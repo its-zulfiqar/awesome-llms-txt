@@ -2,8 +2,8 @@
 
 A live, research-backed directory and benchmark dataset tracking `/llms.txt` adoption, AI crawler permissions (`OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), and JSON-LD structured data across **200+ leading global websites**.
 
-> **Live Interactive Scorecards:** Browse all 200+ domain audits at **[LLMrush AI Visibility Directory](https://llmrush.org)**  
-> **Full Benchmark Research:** Read the complete analysis in our **[AI Search Visibility Study (200 Websites)](https://llmrush.org)**
+> **Live Interactive Scorecards:** Browse all 200+ domain audits at **[LLMrush AI Visibility Directory](https://app.llmrush.org/directory)**  
+> **Full Benchmark Research:** Read the complete analysis in our **[AI Search Visibility Study (200 Websites)](https://llmrush.org/blog/2026-ai-search-visibility-study-200-websites/)**
 
 ---
 
@@ -21,29 +21,29 @@ A live, research-backed directory and benchmark dataset tracking `/llms.txt` ado
 
 | Domain | Category | AI Readiness Score | Live File | Full Audit |
 | :--- | :--- | :---: | :--- | :--- |
-| **asana.com** | SaaS | **100 / 100** | `://asana.com` | [View Scorecard](https://llmrush.org) |
-| **netlify.com** | SaaS | **100 / 100** | `://netlify.com` | [View Scorecard](https://llmrush.org) |
-| **jasper.ai** | AI | **100 / 100** | `jasper.ai/llms.txt` | [View Scorecard](https://llmrush.org) |
-| **amplitude.com** | SaaS | **100 / 100** | `://amplitude.com` | [View Scorecard](https://llmrush.org) |
-| **shopify.com** | E-commerce | **85 / 100** | `://shopify.com` | [View Scorecard](https://llmrush.org) |
-| **stripe.com** | Finance | **85 / 100** | `://stripe.com` | [View Scorecard](https://llmrush.org) |
-| **hubspot.com** | SaaS | **85 / 100** | `://hubspot.com` | [View Scorecard](https://llmrush.org) |
-| **cloudflare.com** | SaaS | **85 / 100** | `://cloudflare.com` | [View Scorecard](https://llmrush.org) |
-| **vercel.com** | SaaS | **85 / 100** | `://vercel.com` | [View Scorecard](https://llmrush.org) |
-| **notion.so** | SaaS | **85 / 100** | `notion.so/llms.txt` | [View Scorecard](https://llmrush.org) |
+| **asana.com** | SaaS | **100 / 100** | `://asana.com` | [View Scorecard](https://app.llmrush.org/audit/asana.com) |
+| **netlify.com** | SaaS | **100 / 100** | `://netlify.com` | [View Scorecard](https://app.llmrush.org/audit/netlify.com) |
+| **jasper.ai** | AI | **100 / 100** | `jasper.ai/llms.txt` | [View Scorecard](https://app.llmrush.org/audit/jasper.ai) |
+| **amplitude.com** | SaaS | **100 / 100** | `://amplitude.com` | [View Scorecard](https://app.llmrush.org/amplitude.com) |
+| **shopify.com** | E-commerce | **85 / 100** | `://shopify.com` |[View Scorecard](https://app.llmrush.org/audit/shopify.com) |
+| **stripe.com** | Finance | **85 / 100** | `://stripe.com` | [View Scorecard](https://app.llmrush.org/audit/stripe.com) |
+| **hubspot.com** | SaaS | **85 / 100** | `://hubspot.com` | [View Scorecard](https://app.llmrush.org/audit/hubspot.com) |
+| **cloudflare.com** | SaaS | **85 / 100** | `://cloudflare.com` | [View Scorecard](https://app.llmrush.org/audit/cloudflare.com) 
+| **vercel.com** | SaaS | **85 / 100** | `://vercel.com` | [View Scorecard](https://app.llmrush.org/audit/vercel.com) |
+| **notion.so** | SaaS | **85 / 100** | `notion.so/llms.txt` | [View Scorecard](https://app.llmrush.org/audit/notion.so) |
 
 ---
 
 ## Free Open Tools to Audit & Generate `/llms.txt`
 
-* **[Free AI Visibility Checker](https://llmrush.org)** — Check `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `/llms.txt`, and schema on any domain.
-* **[Free LLMs.txt Generator](https://llmrush.org)** — Generate a spec-compliant `/llms.txt` file in seconds.
-* **[Free LLMs.txt Validator](https://llmrush.org)** — Validate formatting, headers, and links in your existing `/llms.txt`.
-* **[Free GPTBot Access Checker](https://llmrush.org)** — Verify `robots.txt` rules for OpenAI crawlers.
-* **[Free FAQ Schema Generator](https://llmrush.org)** — Create clean JSON-LD structured data for AI search engines.
+* **[Free AI Visibility Checker]((https://llmrush.org/ai-visibility-checker/)** — Check `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `/llms.txt`, and schema on any domain.
+* **[Free LLMs.txt Generator](https://llmrush.org/llms-txt-generator/)** — Generate a spec-compliant `/llms.txt` file in seconds.
+* **[Free LLMs.txt Validator](https://llmrush.org/llms-txt-validator/)** — Validate formatting, headers, and links in your existing `/llms.txt`.
+* **[Free GPTBot Access Checker](https://llmrush.org/gptbot-checker/)** — Verify `robots.txt` rules for OpenAI crawlers.
+* **[Free FAQ Schema Generator]((https://llmrush.org/faq-schema-generator/)** — Create clean JSON-LD structured data for AI search engines.
 
 ---
 
 ## Contributing
 
-Want to add a domain or submit an updated `/llms.txt` benchmark? Run a live scan on **[LLMrush Bulk Audit](https://llmrush.org)** or open an issue in this repository.
+Want to add a domain or submit an updated `/llms.txt` benchmark? Run a live scan on **[LLMrush Bulk Audit](https://app.llmrush.org/bulk-audit)** or open an issue in this repository.
