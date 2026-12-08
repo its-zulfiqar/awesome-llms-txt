@@ -1,8 +1,8 @@
 # Awesome LLMs.txt & AI Search Visibility Dataset
 
-A live, research-backed directory and benchmark dataset tracking `/llms.txt` adoption, AI crawler permissions (`OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), and JSON-LD structured data across **200+ leading global websites**.
+A live, research-backed directory and benchmark dataset tracking `/llms.txt` adoption, AI crawler permissions (`OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`), and JSON-LD structured data across **1000+ leading global websites**.
 
-> **Live Interactive Scorecards:** Browse all 200+ domain audits at **[LLMrush AI Visibility Directory](https://app.llmrush.org/directory)**  
+> **Live Interactive Scorecards:** Browse all 1000+ domain audits at **[LLMrush AI Visibility Directory](https://app.llmrush.org/directory)**  
 > **Full Benchmark Research:** Read the complete analysis in our **[AI Search Visibility Study (200 Websites)](https://llmrush.org/blog/2026-ai-search-visibility-study-200-websites/)**
 
 ---
