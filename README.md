@@ -41,8 +41,8 @@ A live, research-backed directory and benchmark dataset tracking `/llms.txt` ado
 * **[Free LLMs.txt Validator](https://llmrush.org/llms-txt-validator/)** — Validate formatting, headers, and links in your existing `/llms.txt`.
 * **[Free GPTBot Access Checker](https://llmrush.org/gptbot-checker/)** — Verify `robots.txt` rules for OpenAI crawlers.
 * **[Free FAQ Schema Generator]((https://llmrush.org/faq-schema-generator/)** — Create clean JSON-LD structured data for AI search engines.
-* - [LLMrush LLMs.txt Generator](https://llmrush.org) - Free browser-based generator to create spec-compliant `/llms.txt` files in seconds.
-- [LLMrush LLMs.txt Validator](https://llmrush.org) - Validate live `/llms.txt` syntax, H1/H2 structure, HTTP status codes, and links.
+* **[LLMrush LLMs.txt Generator](https://llmrush.org) - Free browser-based generator to create spec-compliant `/llms.txt` files in seconds.
+ **[LLMrush LLMs.txt Validator](https://llmrush.org) - Validate live `/llms.txt` syntax, H1/H2 structure, HTTP status codes, and links.
 
 ---
 
