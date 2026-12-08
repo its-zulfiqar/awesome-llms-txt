@@ -34,15 +34,16 @@ A live, research-backed directory and benchmark dataset tracking `/llms.txt` ado
 
 ---
 
-## Free Open Tools to Audit & Generate `/llms.txt`
+## Free Open Tools to Audit & Generate /llms.txt
 
-* **[Free AI Visibility Checker]((https://llmrush.org/ai-visibility-checker/)** — Check `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `/llms.txt`, and schema on any domain.
-* **[Free LLMs.txt Generator](https://llmrush.org/llms-txt-generator/)** — Generate a spec-compliant `/llms.txt` file in seconds.
-* **[Free LLMs.txt Validator](https://llmrush.org/llms-txt-validator/)** — Validate formatting, headers, and links in your existing `/llms.txt`.
-* **[Free GPTBot Access Checker](https://llmrush.org/gptbot-checker/)** — Verify `robots.txt` rules for OpenAI crawlers.
-* **[Free FAQ Schema Generator]((https://llmrush.org/faq-schema-generator/)** — Create clean JSON-LD structured data for AI search engines.
-* [LLMrush LLMs.txt Generator]((https://llmrush.org/llms-txt-generator/) - Free browser-based generator to create spec-compliant `/llms.txt` files in seconds.
-* [LLMrush LLMs.txt Validator(https://llmrush.org/llms-txt-validator/) - Validate live `/llms.txt` syntax, H1/H2 structure, HTTP status codes, and links.
+- **[Free AI Visibility Checker](https://llmrush.org/ai-visibility-checker/)**
+- **[Free LLMs.txt Generator](https://llmrush.org/llms-txt-generator/)** 
+- **[Free LLMs.txt Validator](https://llmrush.org/llms-txt-validator/)**
+- **[Free AI Robots.txt Generator](https://llmrush.org/ai-robots-txt-generator/)** 
+- **[Free AI Schema Generator]((https://llmrush.org/ai-schema-generator/)**
+- **[Free AI Citation Generator](https://llmrush.org/ai-citation-generator/)** 
+- **[Free GPTBot Access Checker](https://llmrush.org/gptbot-checker/)**
+- **[Free FAQ Schema Generator](https://llmrush.org/faq-schema-generator/)** 
 
 ---
 
