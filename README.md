@@ -40,7 +40,7 @@ A live, research-backed directory and benchmark dataset tracking `/llms.txt` ado
 - **[Free LLMs.txt Generator](https://llmrush.org/llms-txt-generator/)** 
 - **[Free LLMs.txt Validator](https://llmrush.org/llms-txt-validator/)**
 - **[Free AI Robots.txt Generator](https://llmrush.org/ai-robots-txt-generator/)** 
-- **[Free AI Schema Generator]((https://llmrush.org/ai-schema-generator/)**
+- **[Free AI Schema Generator](https://llmrush.org/ai-schema-generator/)**
 - **[Free AI Citation Generator](https://llmrush.org/ai-citation-generator/)** 
 - **[Free GPTBot Access Checker](https://llmrush.org/gptbot-checker/)**
 - **[Free FAQ Schema Generator](https://llmrush.org/faq-schema-generator/)** 
